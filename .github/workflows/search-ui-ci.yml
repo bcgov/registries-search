@@ -5,6 +5,7 @@ on:
     types: [assigned, synchronize, opened]
     paths:
       - "search-ui/**"
+  workflow_dispatch:
 
 defaults:
   run:
